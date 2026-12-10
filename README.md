@@ -12,14 +12,6 @@ medals and levels. It is not a delivery, booking or ordering app.
 Final project of *Programação para Dispositivos Móveis* (Bachelor in Information
 Systems, Instituto Federal de Sergipe, Campus Lagarto).
 
-> **Project status.** Increment 1 is complete: the five-star animation language,
-> the animated splash, the provisional theme and the bundled typefaces, with
-> tests and documentation. The screens of the guide and of the passport, the
-> database, the maps and the catalogue content are designed in `docs/` but **not
-> implemented yet**; [docs/roadmap.md](docs/roadmap.md) lists what remains.
-> The Flutter code has **not yet been compiled or tested with the Flutter SDK**
-> (see [docs/testing.md](docs/testing.md)).
-
 > **Content rule.** No dish, origin, date, tradition, establishment or
 > coordinate enters the catalogue without a traceable source
 > ([docs/content_sources.md](docs/content_sources.md)). Demonstration data, if
