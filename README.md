@@ -35,12 +35,10 @@ All project-authored code, comments and documentation use British English
 
 ## Technologies
 
-Dart and Flutter (stable channel, 3.24 or newer), Material 3, `CustomPainter`
-animations. Planned for the next increments, as specified in the master brief:
+Dart and Flutter (stable channel, 3.24 or newer). Planned for the next increments, as specified in the master brief:
 `provider`, `sqflite`, `path`, `path_provider`, `flutter_map`, `latlong2`,
 `geolocator`, `image_picker`, `flutter_svg`, `shared_preferences`, `intl`,
-`url_launcher`, `share_plus`, `flutter_launcher_icons`. Only
-`flutter_native_splash` (development) is declared today.
+`url_launcher`, `share_plus`, `flutter_launcher_icons`.
 
 ## Quick start (Windows, PowerShell)
 
@@ -58,20 +56,6 @@ flutter run
 existing file. Full setup, emulator and device notes:
 [docs/installation.md](docs/installation.md). Running, the gallery, simulated
 loading times and reduced motion: [docs/running_and_testing.md](docs/running_and_testing.md).
-
-## Main decisions so far
-
-* Five-star symbol after the flag of Sergipe: four smaller stars around a
-  larger centre star; geometry measured on the author's concept study.
-* One animation language: each movement is a pure function from progress to
-  the poses of the five stars, painted by a single `CustomPainter`; six
-  movements (gather, orbit, pulse, stamp, celebrate, constellation).
-* The splash compresses its introduction when the app is ready early and
-  loops while it is not; it never adds artificial waiting.
-* Display typeface: the Casa Baru poster face is not in Google Fonts and could
-  not be identified yet; Lexend Exa (OFL) stands in.
-* Offline-first: catalogue, passport and municipality polygons stored on the
-  device; no account and no server in the first version.
 
 ## Documentation
 
