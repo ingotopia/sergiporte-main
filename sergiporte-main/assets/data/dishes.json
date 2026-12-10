@@ -1,0 +1,1452 @@
+[
+ {
+  "id": "mandioca",
+  "name": "Mandioca",
+  "summary": "Raiz apontada como o alimento típico mais lembrado numa pesquisa com 383 moradores de Lagarto, feita em 2016.",
+  "history": "Segundo o estudo, a mandioca tem venda intensa na feira livre de Lagarto, que funciona aos domingos, segundas e quintas-feiras.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "frutos-e-raizes"
+  ],
+  "ingredients": [
+   "mandioca"
+  ],
+  "municipalities": [
+   {
+    "code": 2803500,
+    "note": "Alimento típico mais citado pelos moradores",
+    "reference": "souza-sena-nascimento-2024"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 6–7, 9, 12–13"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "jaca",
+  "name": "Jaca",
+  "summary": "Fruta que aparece entre os alimentos típicos mais citados pelos moradores de Lagarto.",
+  "history": "O estudo registra o apelido de Lagarto: terra dos papajacas.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "frutos-e-raizes"
+  ],
+  "ingredients": [
+   "jaca"
+  ],
+  "municipalities": [
+   {
+    "code": 2803500,
+    "note": "Entre os alimentos típicos mais citados",
+    "reference": "souza-sena-nascimento-2024"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 4, 9"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "manicoba",
+  "name": "Maniçoba",
+  "summary": "Prato salgado mais citado pelos moradores de Lagarto, embora o estudo o apresente como típico do Pará.",
+  "history": "Em Lagarto, segundo o estudo, a maniçoba costuma ser feita aos sábados.",
+  "preparation": "Leva folhas de mandioca, que passam cerca de uma semana no preparo para eliminar o ácido cianídrico, cozidas com carne de porco, carne de boi e carnes defumadas ou salgadas.",
+  "allergen_note": null,
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados"
+  ],
+  "ingredients": [
+   "folha de mandioca",
+   "carne de porco",
+   "carne de boi"
+  ],
+  "municipalities": [
+   {
+    "code": 2803500,
+    "note": "Prato salgado mais citado pelos moradores",
+    "reference": "souza-sena-nascimento-2024"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 10, 13"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "arroz-com-galinha",
+  "name": "Arroz com galinha",
+  "summary": "Arroz branco bem cozido, em ponto de papa, com galinha ao molho e acompanhado de vatapá; um dos pratos salgados mais citados em Lagarto.",
+  "history": "Segundo o estudo, em Lagarto é feito às sextas-feiras.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados"
+  ],
+  "ingredients": [
+   "arroz",
+   "galinha"
+  ],
+  "municipalities": [
+   {
+    "code": 2803500,
+    "note": "Entre os pratos salgados mais citados",
+    "reference": "souza-sena-nascimento-2024"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 10, 13"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "cuscuz",
+  "name": "Cuscuz de milho",
+  "summary": "Flocos de milho com água e sal, cozidos no cuscuzeiro: presente na mesa de Lagarto, de Aracaju e do semiárido sergipano.",
+  "history": "Em Lagarto, o estudo o descreve como alimento barato e de consumo diário, de origem africana segundo a literatura citada pelos autores. Em Aracaju, Castro e Santos (2012) registram o apelido teimosinho, porque o cuscuz não sai da mesa do café da manhã, e contam que o restaurante mais conhecido pelo prato usa receitas da Paraíba. No semiárido, o cuscuz de milho está entre as receitas lembradas pelas mulheres de Nossa Senhora da Glória.",
+  "preparation": "Os flocos de milho são umedecidos com água e sal e cozidos no cuscuzeiro.",
+  "allergen_note": null,
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados"
+  ],
+  "ingredients": [
+   "flocos de milho",
+   "água",
+   "sal"
+  ],
+  "municipalities": [
+   {
+    "code": 2803500,
+    "note": "Entre os pratos salgados mais citados",
+    "reference": "souza-sena-nascimento-2024"
+   },
+   {
+    "code": 2800308,
+    "note": "Chamado de teimosinho",
+    "reference": "castro-santos-2012"
+   },
+   {
+    "code": 2804508,
+    "note": "Receita citada pelas mulheres entrevistadas",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 10, 13"
+   },
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169–171"
+   },
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1932"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "doce-de-leite",
+  "name": "Doce de leite",
+  "summary": "Doce mais citado pelos moradores de Lagarto; segundo o estudo, é o mesmo doce que em outros lugares se chama ambrosia.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": "A receita descrita pela fonte leva leite e ovos.",
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces"
+  ],
+  "ingredients": [
+   "leite",
+   "vinagre ou limão",
+   "açúcar",
+   "ovos",
+   "cravo"
+  ],
+  "municipalities": [
+   {
+    "code": 2803500,
+    "note": "Doce mais citado pelos moradores",
+    "reference": "souza-sena-nascimento-2024"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 11"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "arroz-doce",
+  "name": "Arroz doce",
+  "summary": "Em Lagarto é feito com leite de coco; no semiárido, está entre as comidas das festas juninas.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces",
+   "festas-juninas"
+  ],
+  "ingredients": [
+   "arroz",
+   "leite de coco"
+  ],
+  "municipalities": [
+   {
+    "code": 2803500,
+    "note": "Entre os doces mais citados, com leite de coco",
+    "reference": "souza-sena-nascimento-2024"
+   },
+   {
+    "code": 2804508,
+    "note": "Comida das festas juninas",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festas-juninas-semiarido",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "references": [
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 11"
+   },
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "cocada",
+  "name": "Cocada",
+  "summary": "Doce de coco vendido em São Cristóvão ao lado das bolachinhas de goma e dos sequilhos, e lembrado também pelos moradores de Lagarto.",
+  "history": "Azevedo e Silveira (2016) citam as cocadas de forno entre as especialidades de São Cristóvão.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces"
+  ],
+  "ingredients": [
+   "coco"
+  ],
+  "municipalities": [
+   {
+    "code": 2806701,
+    "note": "Vendida na Rua Tobias Barreto",
+    "reference": "leal-aragao-2012"
+   },
+   {
+    "code": 2803500,
+    "note": "Entre os doces citados pelos moradores",
+    "reference": "souza-sena-nascimento-2024"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-senhor-dos-passos",
+    "reference": "leal-aragao-2012"
+   }
+  ],
+  "references": [
+   {
+    "id": "leal-aragao-2012",
+    "locator": "p. 392"
+   },
+   {
+    "id": "azevedo-silveira-2016",
+    "locator": "p. 81"
+   },
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 11"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "pe-de-moleque",
+  "name": "Pé-de-moleque",
+  "summary": "Na versão registrada no semiárido sergipano, leva massa de puba, cravo, canela e coco e é assado na folha de bananeira, diferente do pé-de-moleque de amendoim comum em outras partes do Brasil.",
+  "history": "Em Nossa Senhora da Glória é comida das festas juninas. Em São Cristóvão, aparece entre os doces vendidos na festa de Nosso Senhor dos Passos, e em Lagarto foi lembrado pelos moradores entre os doces típicos.",
+  "preparation": "A massa de puba, temperada com cravo, canela e coco, é embrulhada em folha de bananeira e assada sobre uma chapa de metal.",
+  "allergen_note": null,
+  "regional_scope": "characteristic",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces",
+   "festas-juninas",
+   "sertao"
+  ],
+  "ingredients": [
+   "puba",
+   "cravo",
+   "canela",
+   "coco",
+   "folha de bananeira"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Comida das festas juninas",
+    "reference": "lima-santos-silva-2020"
+   },
+   {
+    "code": 2806701,
+    "note": "Vendido na festa de Nosso Senhor dos Passos",
+    "reference": "leal-aragao-2012"
+   },
+   {
+    "code": 2803500,
+    "note": "Entre os doces citados pelos moradores",
+    "reference": "souza-sena-nascimento-2024"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festas-juninas-semiarido",
+    "reference": "lima-santos-silva-2020"
+   },
+   {
+    "id": "festa-senhor-dos-passos",
+    "reference": "leal-aragao-2012"
+   }
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1931–1933"
+   },
+   {
+    "id": "leal-aragao-2012",
+    "locator": "p. 391"
+   },
+   {
+    "id": "azevedo-silveira-2016",
+    "locator": "p. 81"
+   },
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 11"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "mungunza",
+  "name": "Mungunzá",
+  "summary": "Preparação de milho lembrada entre os doces de Lagarto, entre os derivados do milho estudados em Aracaju e entre as comidas juninas do semiárido.",
+  "history": "As fontes escrevem o nome de três formas: mungunzá, munguzá e mugunzá. Em Nossa Senhora da Glória, os festejos de junho coincidem com a colheita do milho.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces",
+   "festas-juninas"
+  ],
+  "ingredients": [
+   "milho"
+  ],
+  "municipalities": [
+   {
+    "code": 2803500,
+    "note": "Entre os doces citados pelos moradores",
+    "reference": "souza-sena-nascimento-2024"
+   },
+   {
+    "code": 2800308,
+    "note": "Entre os derivados do milho estudados",
+    "reference": "castro-santos-2012"
+   },
+   {
+    "code": 2804508,
+    "note": "Comida das festas juninas",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festas-juninas-semiarido",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "references": [
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 11"
+   },
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169"
+   },
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1931–1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "queijada",
+  "name": "Queijada",
+  "summary": "O doce mais conhecido de São Cristóvão: massa de farinha do reino, manteiga e leite com cobertura de coco, registrada como patrimônio imaterial de Sergipe em 2011.",
+  "history": "Segundo Leal e Aragão (2012), a receita chegou com os portugueses, e o queijo da versão original deu lugar ao coco. Azevedo e Silveira (2016) falam de uma tradição de mais de 200 anos, mantida por doceiras do centro histórico e por uma cooperativa de doces do povoado Cabrita. As duas fontes citam o Decreto estadual nº 27.720, de 24 de março de 2011, que registrou a queijada como patrimônio imaterial de Sergipe.",
+  "preparation": null,
+  "allergen_note": "A receita descrita pelas fontes leva farinha de trigo (farinha do reino), manteiga e leite.",
+  "regional_scope": "characteristic",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces"
+  ],
+  "ingredients": [
+   "farinha do reino",
+   "manteiga",
+   "leite",
+   "coco"
+  ],
+  "municipalities": [
+   {
+    "code": 2806701,
+    "note": "Patrimônio imaterial de Sergipe desde 2011",
+    "reference": "azevedo-silveira-2016"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-senhor-dos-passos",
+    "reference": "leal-aragao-2012"
+   }
+  ],
+  "references": [
+   {
+    "id": "leal-aragao-2012",
+    "locator": "p. 391–392"
+   },
+   {
+    "id": "azevedo-silveira-2016",
+    "locator": "p. 81"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "bricelete",
+  "name": "Bricelete",
+  "summary": "Doce de várias camadas feito pelas irmãs do Lar Imaculada Conceição, em São Cristóvão, a partir de uma receita suíça, segundo as fontes.",
+  "history": "Azevedo e Silveira (2016) descrevem a receita, com ovos, leite, açúcar, farinha e manteiga, e laranja e limão como opcionais, e a máquina elétrica que marca desenhos geométricos na massa. Leal e Aragão (2012) mencionam o suco de laranja e as raspas de limão.",
+  "preparation": null,
+  "allergen_note": "A receita descrita pelas fontes leva ovos, leite, manteiga e farinha.",
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces"
+  ],
+  "ingredients": [
+   "ovos",
+   "leite",
+   "açúcar",
+   "farinha",
+   "manteiga",
+   "laranja",
+   "limão"
+  ],
+  "municipalities": [
+   {
+    "code": 2806701,
+    "note": "Feito no Lar Imaculada Conceição",
+    "reference": "azevedo-silveira-2016"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-senhor-dos-passos",
+    "reference": "leal-aragao-2012"
+   }
+  ],
+  "references": [
+   {
+    "id": "azevedo-silveira-2016",
+    "locator": "p. 82"
+   },
+   {
+    "id": "leal-aragao-2012",
+    "locator": "p. 391, nota 8"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "bolachinha-de-goma",
+  "name": "Bolachinha de goma",
+  "summary": "Biscoito de goma vendido em São Cristóvão; segundo Leal e Aragão (2012), as doceiras trocaram o leite de coco pela água de coco para a massa render mais.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces"
+  ],
+  "ingredients": [
+   "goma",
+   "água de coco"
+  ],
+  "municipalities": [
+   {
+    "code": 2806701,
+    "note": "Vendida na Rua Tobias Barreto",
+    "reference": "leal-aragao-2012"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-senhor-dos-passos",
+    "reference": "leal-aragao-2012"
+   }
+  ],
+  "references": [
+   {
+    "id": "leal-aragao-2012",
+    "locator": "p. 392"
+   },
+   {
+    "id": "azevedo-silveira-2016",
+    "locator": "p. 81"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "sarolho",
+  "name": "Sarolho",
+  "summary": "Espécie de beiju arredondado, citado entre os doces e quitutes de São Cristóvão.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces"
+  ],
+  "ingredients": [],
+  "municipalities": [
+   {
+    "code": 2806701,
+    "note": "Entre as especialidades da cidade",
+    "reference": "azevedo-silveira-2016"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-senhor-dos-passos",
+    "reference": "leal-aragao-2012"
+   }
+  ],
+  "references": [
+   {
+    "id": "leal-aragao-2012",
+    "locator": "p. 391, nota 9"
+   },
+   {
+    "id": "azevedo-silveira-2016",
+    "locator": "p. 81"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "beiju",
+  "name": "Beiju",
+  "summary": "Citado entre os quitutes vendidos em São Cristóvão; Azevedo e Silveira (2016) registram o beiju molhado entre as especialidades da cidade.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces"
+  ],
+  "ingredients": [],
+  "municipalities": [
+   {
+    "code": 2806701,
+    "note": "Beiju molhado, entre as especialidades da cidade",
+    "reference": "azevedo-silveira-2016"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-senhor-dos-passos",
+    "reference": "leal-aragao-2012"
+   }
+  ],
+  "references": [
+   {
+    "id": "leal-aragao-2012",
+    "locator": "p. 391"
+   },
+   {
+    "id": "azevedo-silveira-2016",
+    "locator": "p. 81"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "malcasado",
+  "name": "Malcasado",
+  "summary": "Citado entre as especialidades de São Cristóvão e entre as receitas das mulheres de Nossa Senhora da Glória. As fontes não descrevem o preparo.",
+  "history": "Azevedo e Silveira (2016) escrevem má casado; Lima, Santos e Silva (2020), malcasado.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [],
+  "ingredients": [],
+  "municipalities": [
+   {
+    "code": 2806701,
+    "note": "Entre as especialidades da cidade",
+    "reference": "azevedo-silveira-2016"
+   },
+   {
+    "code": 2804508,
+    "note": "Receita citada pelas mulheres entrevistadas",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "azevedo-silveira-2016",
+    "locator": "p. 81"
+   },
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1932"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "caranguejo",
+  "name": "Caranguejo",
+  "summary": "Uma das comidas estudadas em restaurantes de Aracaju: segundo Castro e Santos (2012), é consumido a qualquer hora do dia.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "mangue"
+  ],
+  "ingredients": [
+   "caranguejo"
+  ],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Consumido a qualquer hora do dia",
+    "reference": "castro-santos-2012"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169–170"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "guaiamum",
+  "name": "Guaiamum",
+  "summary": "Citado com o caranguejo e o siri entre as comidas estudadas em restaurantes de Aracaju. A fonte não descreve o preparo.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "mangue"
+  ],
+  "ingredients": [
+   "guaiamum"
+  ],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Entre as comidas estudadas",
+    "reference": "castro-santos-2012"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "siri",
+  "name": "Siri",
+  "summary": "Citado com o caranguejo e o guaiamum entre as comidas estudadas em restaurantes de Aracaju. A fonte não descreve o preparo.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "mangue"
+  ],
+  "ingredients": [
+   "siri"
+  ],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Entre as comidas estudadas",
+    "reference": "castro-santos-2012"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "moqueca",
+  "name": "Moqueca",
+  "summary": "Em Aracaju, segundo Castro e Santos (2012), a moqueca destaca o leite de coco, a castanha e o amendoim, e os turistas procuram pratos parecidos com os da Bahia.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": "A versão descrita pela fonte leva castanha e amendoim.",
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados"
+  ],
+  "ingredients": [
+   "leite de coco",
+   "castanha",
+   "amendoim"
+  ],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Com leite de coco, castanha e amendoim",
+    "reference": "castro-santos-2012"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169–171"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "acaraje",
+  "name": "Acarajé",
+  "summary": "Estudado em Aracaju com o vatapá e o caruru. As cozinheiras, que os turistas chamam de baianas do acarajé, dizem-se sergipanas.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados"
+  ],
+  "ingredients": [],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Estudado com o vatapá e o caruru",
+    "reference": "castro-santos-2012"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169–171"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "pirao-de-capao",
+  "name": "Pirão de capão",
+  "summary": "Pirão de galo capado servido em restaurantes típicos de Aracaju, principalmente no Mercado Municipal; no semiárido, a versão com fava reúne as famílias nos fins de semana.",
+  "history": "Castro e Santos (2012) não encontraram registros bibliográficos sobre o prato em Aracaju. Em Nossa Senhora da Glória, o pirão de capão com fava está entre as receitas mais citadas pelas mulheres entrevistadas.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados"
+  ],
+  "ingredients": [
+   "capão"
+  ],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Servido no Mercado Municipal",
+    "reference": "castro-santos-2012"
+   },
+   {
+    "code": 2804508,
+    "note": "Pirão de capão com fava, nos fins de semana",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169–171"
+   },
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1932–1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "feijoada-sergipana",
+  "name": "Feijoada sergipana",
+  "summary": "Feijoada cozida com legumes e verduras: em Aracaju é servida nos restaurantes da orla, e no semiárido reúne as famílias nos fins de semana.",
+  "history": "Castro e Santos (2012) a descrevem como uma mistura da feijoada carioca com legumes cozidos, preparada de modo próprio em Aracaju. Em Nossa Senhora da Glória, está entre as receitas mais citadas pelas mulheres entrevistadas.",
+  "preparation": "Na receita registrada no semiárido, o feijão preto ou carioca cozinha com batata-doce, cenoura, batata, abóbora, maxixe, repolho, quiabo e couve, com charque, bucho, linguiça calabresa e miúdos de porco, como tripa e bucho.",
+  "allergen_note": null,
+  "regional_scope": "characteristic",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados"
+  ],
+  "ingredients": [
+   "feijão",
+   "batata-doce",
+   "cenoura",
+   "batata",
+   "abóbora",
+   "maxixe",
+   "repolho",
+   "quiabo",
+   "couve",
+   "charque",
+   "bucho",
+   "linguiça calabresa",
+   "miúdos de porco"
+  ],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Servida nos restaurantes da orla",
+    "reference": "castro-santos-2012"
+   },
+   {
+    "code": 2804508,
+    "note": "Prato dos fins de semana em família",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169–171"
+   },
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1931–1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "tapioca",
+  "name": "Tapioca",
+  "summary": "Comum em Aracaju, onde é vendida em muitas barracas da orla. Castro e Santos (2012) não encontraram um modo de preparo próprio da cidade nem uma história conhecida.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [],
+  "ingredients": [],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Vendida nas barracas da orla",
+    "reference": "castro-santos-2012"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169–172"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "carne-de-sol",
+  "name": "Carne de sol com pirão de leite",
+  "summary": "Comida das três refeições, servida com pirão de leite ou com macaxeira; em Aracaju, os turistas a procuram sobretudo nos restaurantes dos mercados.",
+  "history": "Segundo Castro e Santos (2012), a carne de sol tem vários nomes, costuma ser confundida com o charque e tem origem ligada à conservação da carne no sal, no período colonial; Aracaju é centro de consumo, e não de produção. No semiárido, o pirão de leite com carne de sol está entre as receitas lembradas pelas mulheres de Nossa Senhora da Glória.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados"
+  ],
+  "ingredients": [
+   "carne de sol",
+   "leite",
+   "macaxeira"
+  ],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Procurada nos restaurantes dos mercados",
+    "reference": "castro-santos-2012"
+   },
+   {
+    "code": 2804508,
+    "note": "Pirão de leite e carne de sol",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169–172"
+   },
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1932"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "amendoim-cozido",
+  "name": "Amendoim cozido",
+  "summary": "Citado com a castanha entre as comidas estudadas em Aracaju. A fonte não descreve o preparo.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": "É o próprio amendoim.",
+  "regional_scope": "shared",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [],
+  "ingredients": [
+   "amendoim"
+  ],
+  "municipalities": [
+   {
+    "code": 2800308,
+    "note": "Entre as comidas estudadas",
+    "reference": "castro-santos-2012"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 169–171"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "doce-de-batata-de-umbu",
+  "name": "Doce de batata de umbu",
+  "summary": "A receita mais citada pelas 47 mulheres entrevistadas em comunidades rurais de Nossa Senhora da Glória; usa a batata do umbuzeiro.",
+  "history": "A batata é o xilopódio, a parte subterrânea do umbuzeiro. O doce é preparado para a festa de Nossa Senhora da Glória, em 15 de agosto, época em que o umbuzeiro dá frutos.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces",
+   "sertao"
+  ],
+  "ingredients": [
+   "batata de umbu"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Receita mais citada pelas mulheres entrevistadas",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-nossa-senhora-da-gloria",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1931–1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "doce-de-palma",
+  "name": "Doce de palma",
+  "summary": "Feito com os brotos laterais da palma; a segunda receita mais citada pelas mulheres de comunidades rurais de Nossa Senhora da Glória.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces",
+   "sertao"
+  ],
+  "ingredients": [
+   "broto de palma"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Segunda receita mais citada",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1931–1932"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "cozido-de-bode",
+  "name": "Cozido de bode",
+  "summary": "Prato preparado para a festa de Nossa Senhora da Glória, em 15 de agosto, segundo as mulheres entrevistadas no semiárido.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados",
+   "sertao"
+  ],
+  "ingredients": [
+   "carne de bode"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Prato da festa da padroeira",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-nossa-senhora-da-gloria",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1931–1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "buchada-de-bode",
+  "name": "Buchada de bode",
+  "summary": "Feita com o bucho e as vísceras do bode, lavados em água quente e temperados; preparada para a festa de Nossa Senhora da Glória e para reunir a família.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "salgados",
+   "sertao"
+  ],
+  "ingredients": [
+   "bucho de bode",
+   "vísceras de bode",
+   "temperos"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Prato da festa da padroeira",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-nossa-senhora-da-gloria",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1930–1934"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "pudim-de-macaxeira",
+  "name": "Pudim de macaxeira",
+  "summary": "Receita dos fins de semana, quando as famílias se reúnem, segundo as mulheres de Nossa Senhora da Glória.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces",
+   "sertao"
+  ],
+  "ingredients": [
+   "macaxeira"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Receita dos fins de semana",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1932–1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "manue",
+  "name": "Manuê",
+  "summary": "Feito de macaxeira, de puba ou de milho e ligado às festas juninas; uma entrevistada lembra que o manuê de puba era feito sobretudo no São João e dá muito trabalho.",
+  "history": "A puba é a massa de mandioca fermentada.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces",
+   "festas-juninas",
+   "sertao"
+  ],
+  "ingredients": [
+   "macaxeira",
+   "puba",
+   "milho"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Comida das festas juninas",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festas-juninas-semiarido",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1931–1934"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "umbuzada",
+  "name": "Umbuzada",
+  "summary": "Preparada com umbu para a festa de Nossa Senhora da Glória, em agosto, quando o umbuzeiro dá frutos.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "sertao"
+  ],
+  "ingredients": [
+   "umbu"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Comida da festa da padroeira",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-nossa-senhora-da-gloria",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1932–1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "sorvete-de-umbu",
+  "name": "Sorvete de umbu",
+  "summary": "Preparado para a festa de Nossa Senhora da Glória, em agosto, época dos frutos do umbuzeiro.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "doces",
+   "sertao"
+  ],
+  "ingredients": [
+   "umbu"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Comida da festa da padroeira",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festa-nossa-senhora-da-gloria",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1932–1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "mudinha",
+  "name": "Mudinha",
+  "summary": "Feita de coco ou de amendoim e citada entre as comidas das festas juninas no semiárido.",
+  "history": null,
+  "preparation": null,
+  "allergen_note": "Uma das versões citadas pela fonte leva amendoim.",
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "festas-juninas",
+   "sertao"
+  ],
+  "ingredients": [
+   "coco",
+   "amendoim"
+  ],
+  "municipalities": [
+   {
+    "code": 2804508,
+    "note": "Comida das festas juninas",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "festivities": [
+   {
+    "id": "festas-juninas-semiarido",
+    "reference": "lima-santos-silva-2020"
+   }
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1932–1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "mangaba",
+  "name": "Mangaba",
+  "summary": "Fruto da mangabeira colhido pelas catadoras do povoado Pontal, em Indiaroba, e vendido em feiras, a atravessadores e ao Programa de Aquisição de Alimentos, que compra também a polpa.",
+  "history": "Mota e colaboradores (2014) acompanharam as catadoras de 2008 a 2011. A safra é sazonal e irregular (a de 2010–2011 foi de dezembro a fevereiro), e os frutos são colhidos quando começam a amadurecer. O Movimento das Catadoras de Mangaba surgiu em 2007, e a Lei estadual nº 7.082, de 16 de dezembro de 2010, reconhece as catadoras como grupo culturalmente diferenciado.",
+  "preparation": null,
+  "allergen_note": null,
+  "regional_scope": "unknown",
+  "image_path": null,
+  "image_credit": null,
+  "image_licence": null,
+  "categories": [
+   "frutos-e-raizes"
+  ],
+  "ingredients": [
+   "mangaba"
+  ],
+  "municipalities": [
+   {
+    "code": 2802809,
+    "note": "Colhida pelas catadoras do povoado Pontal",
+    "reference": "mota-et-al-2014"
+   }
+  ],
+  "festivities": [],
+  "references": [
+   {
+    "id": "mota-et-al-2014",
+    "locator": "p. 243–249, 254–255"
+   }
+  ],
+  "content_status": "published"
+ }
+]

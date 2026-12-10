@@ -1,0 +1,51 @@
+# Flutter and Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+coverage/
+
+# Android (generated or machine-specific files)
+android/.gradle/
+android/captures/
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+android/app/debug
+android/app/profile
+android/app/release
+android/key.properties
+*.jks
+*.keystore
+
+# iOS (generated on a Mac with flutter create)
+ios/Flutter/Generated.xcconfig
+ios/Pods/
+ios/.symlinks/
+
+# LaTeX build files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.bbl
+*.blg
+
+# Python
+__pycache__/
+*.pyc
+
+# Operating systems
+.DS_Store
+Thumbs.db

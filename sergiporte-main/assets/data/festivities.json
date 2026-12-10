@@ -1,0 +1,50 @@
+[
+ {
+  "id": "festa-senhor-dos-passos",
+  "name": "Festa de Nosso Senhor dos Passos",
+  "period": "Quaresma: segundo fim de semana depois do Carnaval",
+  "description": "Festa religiosa de São Cristóvão, realizada na Quaresma, cerca de quinze dias antes da Semana Santa. Segundo o inventário do IPHAN de 2001 citado por Leal e Aragão (2012), acontece desde 1855. A programação inclui o Ofício da Paixão e a missa na sexta-feira, a Procissão do Depósito, à noite, e, no domingo, a Procissão do Encontro, o momento mais esperado; há ainda uma procissão com a Verônica. Os autores estudaram a doçaria vendida aos visitantes durante a festa, como a queijada, o bricelete e a bolachinha de goma.",
+  "municipalities": [
+   2806701
+  ],
+  "references": [
+   {
+    "id": "leal-aragao-2012",
+    "locator": "p. 385, 388–392"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "festa-nossa-senhora-da-gloria",
+  "name": "Festa de Nossa Senhora da Glória",
+  "period": "15 de agosto",
+  "description": "Festa da padroeira de Nossa Senhora da Glória. Segundo as mulheres de comunidades rurais do município ouvidas por Lima, Santos e Silva (2020), é para ela que se preparam a buchada e o cozido de bode, o doce de batata de umbu, o sorvete de umbu e a umbuzada; o umbuzeiro dá frutos em agosto, na mesma época da festa.",
+  "municipalities": [
+   2804508
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1933"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "id": "festas-juninas-semiarido",
+  "name": "Festas juninas no semiárido",
+  "period": "Junho: Santo Antônio, São João e São Pedro",
+  "description": "Nas comunidades rurais de Nossa Senhora da Glória, os festejos de junho coincidem com a colheita do milho. Lima, Santos e Silva (2020) registram como comidas da época o pé-de-moleque de puba, o mugunzá, os manuês de macaxeira, de puba e de milho, o arroz doce e a mudinha.",
+  "municipalities": [
+   2804508
+  ],
+  "references": [
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1931–1934"
+   }
+  ],
+  "content_status": "published"
+ }
+]

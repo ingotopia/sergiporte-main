@@ -1,0 +1,86 @@
+[
+ {
+  "id": "ibge-localidades-se",
+  "authors": "INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE)",
+  "title": "API de localidades: municípios do estado de Sergipe (código 28)",
+  "year": 2026,
+  "venue": "Serviço de dados do IBGE",
+  "doi": null,
+  "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/28/municipios",
+  "source_type": "institutional_document",
+  "accessed_on": "2026-12-09",
+  "note": "Nomes, códigos IBGE, microrregiões e mesorregiões dos 75 municípios."
+ },
+ {
+  "id": "castro-santos-2012",
+  "authors": "CASTRO, Fernanda Meneses de Miranda; SANTOS, Juliana Gomes Marinho dos",
+  "title": "A cultura gastronômica como atrativo turístico: um relato de experiência de um recorte em restaurantes de Aracaju-SE",
+  "year": 2012,
+  "venue": "Revista Hospitalidade, v. 9, n. 2, p. 155–174",
+  "doi": null,
+  "url": "https://www.revhosp.org/hospitalidade/article/view/411",
+  "source_type": "peer_reviewed_article",
+  "accessed_on": "2026-12-09",
+  "note": "Relato de experiência: dez comidas estudadas em restaurantes de Aracaju em 2010."
+ },
+ {
+  "id": "azevedo-silveira-2016",
+  "authors": "AZEVEDO, Eliane Avelina de; SILVEIRA, Fabiana Almeida da",
+  "title": "A gastronomia como elemento do produto turístico: caminhos possíveis para a diversificação da oferta turística em São Cristóvão – SE",
+  "year": 2016,
+  "venue": "Ponta de Lança: Revista Eletrônica de História, Memória & Cultura, v. 10, n. 19, p. 73–91",
+  "doi": null,
+  "url": "https://periodicos.ufs.br/pontadelanca/article/view/8089",
+  "source_type": "peer_reviewed_article",
+  "accessed_on": "2026-12-09",
+  "note": null
+ },
+ {
+  "id": "leal-aragao-2012",
+  "authors": "LEAL, Rosana Eduardo da Silva; ARAGÃO, Ivan Rêgo",
+  "title": "Memória, patrimônio e atrativo turístico: a doçaria na Festa do “Nosso Senhor dos Passos” em São Cristóvão-Sergipe",
+  "year": 2012,
+  "venue": "Revista Rosa dos Ventos – Turismo e Hospitalidade, v. 4, n. 3, p. 384–396",
+  "doi": null,
+  "url": "https://sou.ucs.br/etc/revistas/index.php/rosadosventos/article/view/13400",
+  "source_type": "peer_reviewed_article",
+  "accessed_on": "2026-12-09",
+  "note": null
+ },
+ {
+  "id": "lima-santos-silva-2020",
+  "authors": "LIMA, Juliano Silva; SANTOS, Leila de Fátima Melo; SILVA, Geovana Tabachi",
+  "title": "Saberes e fazeres gastronômico de mulheres de comunidades rurais do semiárido sergipano",
+  "year": 2020,
+  "venue": "Diversitas Journal, v. 5, n. 3, p. 1924–1941",
+  "doi": "10.17648/diversitas-journal-v5i3-1039",
+  "url": null,
+  "source_type": "peer_reviewed_article",
+  "accessed_on": "2026-12-09",
+  "note": "Entrevistas com 47 mulheres de cinco comunidades rurais de Nossa Senhora da Glória."
+ },
+ {
+  "id": "souza-sena-nascimento-2024",
+  "authors": "SOUZA, Milene de Abreu; SENA JÚNIOR, Ailton Santos; NASCIMENTO, Bárbara Melo Santos do",
+  "title": "Food culture: identification of typical food and dishes of a municipality in the Northeast region of Brazil",
+  "year": 2024,
+  "venue": "Revista de Gestão Social e Ambiental, v. 18, n. 4, e07089",
+  "doi": "10.24857/rgsa.v18n4-147",
+  "url": null,
+  "source_type": "peer_reviewed_article",
+  "accessed_on": "2026-12-09",
+  "note": "Pesquisa com 383 moradores de Lagarto, feita em 2016."
+ },
+ {
+  "id": "mota-et-al-2014",
+  "authors": "MOTA, Dalva Maria da; SCHMITZ, Heribert; SILVA JÚNIOR, Josué Francisco da; PORRO, Noemi Miyasaka; OLIVEIRA, Tânia Carolina Viana de",
+  "title": "As catadoras de mangaba no Programa de Aquisição de Alimentos – PAA: um estudo de caso em Sergipe",
+  "year": 2014,
+  "venue": "Revista de Economia e Sociologia Rural, v. 52, n. 3, p. 449–470",
+  "doi": "10.1590/S0103-20032014000300003",
+  "url": null,
+  "source_type": "peer_reviewed_article",
+  "accessed_on": "2026-12-09",
+  "note": "Páginas citadas conforme a cópia do repositório Alice (Embrapa), numerada 241–262."
+ }
+]

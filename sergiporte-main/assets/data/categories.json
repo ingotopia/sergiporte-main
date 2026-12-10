@@ -1,0 +1,38 @@
+[
+ {
+  "id": "doces",
+  "name": "Doces",
+  "sort_order": 1,
+  "description": "Doces e quitutes registrados nas fontes."
+ },
+ {
+  "id": "salgados",
+  "name": "Pratos salgados",
+  "sort_order": 2,
+  "description": "Pratos de sal registrados nas fontes."
+ },
+ {
+  "id": "mangue",
+  "name": "Mangue e maré",
+  "sort_order": 3,
+  "description": "Caranguejo, guaiamum e siri, citados entre as comidas estudadas em Aracaju."
+ },
+ {
+  "id": "festas-juninas",
+  "name": "Festas juninas",
+  "sort_order": 4,
+  "description": "Comidas que as fontes ligam aos festejos de junho."
+ },
+ {
+  "id": "sertao",
+  "name": "Sertão",
+  "sort_order": 5,
+  "description": "Receitas de comunidades rurais de Nossa Senhora da Glória, no semiárido sergipano."
+ },
+ {
+  "id": "frutos-e-raizes",
+  "name": "Frutos e raízes",
+  "sort_order": 6,
+  "description": "Frutos e raízes que as fontes apontam como alimentos de Sergipe."
+ }
+]

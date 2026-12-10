@@ -1,0 +1,13 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    # Snapshot of the code documented in documentacao/ (not part of the app).
+    - documentacao/**
+  errors:
+    # Flutter 3.47 deprecated `package:flutter/material.dart` in favour of the
+    # separate `material_ui` package. The app keeps the framework import so
+    # that it still builds with the Flutter versions installed in the course
+    # labs; switch to `material_ui` when it becomes the norm
+    # (docs/limitations.md). Other deprecations are checked by hand.
+    deprecated_member_use: ignore

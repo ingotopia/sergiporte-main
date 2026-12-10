@@ -1,0 +1,1301 @@
+[
+ {
+  "ibge_code": 2800100,
+  "name": "Amparo do São Francisco",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2800209,
+  "name": "Aquidabã",
+  "microregion": "Nossa Senhora das Dores",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2800308,
+  "name": "Aracaju",
+  "microregion": "Aracaju",
+  "mesoregion": "Leste Sergipano",
+  "summary": "Num estudo feito em 2010 em restaurantes da capital, Castro e Santos (2012) concluíram que os pratos servidos vêm de outras capitais do Nordeste e foram adaptados aos costumes locais: nenhum deles nasceu em Aracaju, embora o modo de preparar mude.",
+  "history": null,
+  "culture": null,
+  "gastronomy": "As comidas estudadas foram o caranguejo, o guaiamum e o siri; o amendoim e a castanha; o pirão de capão, servido principalmente no Mercado Municipal; a feijoada sergipana, servida na orla; o acarajé, o vatapá e o caruru; a tapioca das barracas da orla; a carne de sol com pirão de leite ou macaxeira; as moquecas; e os derivados do milho, como o cuscuz, o munguzá e a canjica.",
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   },
+   {
+    "id": "castro-santos-2012",
+    "locator": "p. 157–158, 169–172"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "ibge_code": 2800407,
+  "name": "Arauá",
+  "microregion": "Boquim",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2800506,
+  "name": "Areia Branca",
+  "microregion": "Agreste de Itabaiana",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2800605,
+  "name": "Barra dos Coqueiros",
+  "microregion": "Aracaju",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2800670,
+  "name": "Boquim",
+  "microregion": "Boquim",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2800704,
+  "name": "Brejo Grande",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2801009,
+  "name": "Campo do Brito",
+  "microregion": "Agreste de Itabaiana",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2801108,
+  "name": "Canhoba",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2801207,
+  "name": "Canindé de São Francisco",
+  "microregion": "Sergipana do Sertão do São Francisco",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2801306,
+  "name": "Capela",
+  "microregion": "Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2801405,
+  "name": "Carira",
+  "microregion": "Carira",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2801504,
+  "name": "Carmópolis",
+  "microregion": "Baixo Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2801603,
+  "name": "Cedro de São João",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2801702,
+  "name": "Cristinápolis",
+  "microregion": "Boquim",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2801900,
+  "name": "Cumbe",
+  "microregion": "Nossa Senhora das Dores",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2802007,
+  "name": "Divina Pastora",
+  "microregion": "Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2802106,
+  "name": "Estância",
+  "microregion": "Estância",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2802205,
+  "name": "Feira Nova",
+  "microregion": "Sergipana do Sertão do São Francisco",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2802304,
+  "name": "Frei Paulo",
+  "microregion": "Carira",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2802403,
+  "name": "Gararu",
+  "microregion": "Sergipana do Sertão do São Francisco",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2802502,
+  "name": "General Maynard",
+  "microregion": "Baixo Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2802601,
+  "name": "Graccho Cardoso",
+  "microregion": "Sergipana do Sertão do São Francisco",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2802700,
+  "name": "Ilha das Flores",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2802809,
+  "name": "Indiaroba",
+  "microregion": "Estância",
+  "mesoregion": "Leste Sergipano",
+  "summary": "No povoado Pontal, as catadoras de mangaba colhem o fruto e o vendem em feiras, a atravessadores e ao Programa de Aquisição de Alimentos (Mota et al., 2014).",
+  "history": null,
+  "culture": "Organizadas desde 2007 no Movimento das Catadoras de Mangaba, as catadoras foram reconhecidas pela Lei estadual nº 7.082, de 2010, como grupo culturalmente diferenciado.",
+  "gastronomy": "A mangaba é vendida como fruta e, ao Programa de Aquisição de Alimentos, também em polpa.",
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   },
+   {
+    "id": "mota-et-al-2014",
+    "locator": "p. 243–258"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "ibge_code": 2802908,
+  "name": "Itabaiana",
+  "microregion": "Agreste de Itabaiana",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2803005,
+  "name": "Itabaianinha",
+  "microregion": "Boquim",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2803104,
+  "name": "Itabi",
+  "microregion": "Sergipana do Sertão do São Francisco",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2803203,
+  "name": "Itaporanga d'Ajuda",
+  "microregion": "Estância",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2803302,
+  "name": "Japaratuba",
+  "microregion": "Japaratuba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2803401,
+  "name": "Japoatã",
+  "microregion": "Japaratuba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2803500,
+  "name": "Lagarto",
+  "microregion": "Agreste de Lagarto",
+  "mesoregion": "Agreste Sergipano",
+  "summary": "Numa pesquisa com 383 moradores feita em 2016, a mandioca e a jaca foram os alimentos típicos mais citados, e a maniçoba, o prato salgado mais lembrado.",
+  "history": null,
+  "culture": "A cidade é chamada de terra dos papajacas, segundo Souza, Sena Júnior e Nascimento (2024).",
+  "gastronomy": "Os moradores apontaram como pratos salgados típicos a maniçoba, feita aos sábados, o arroz com galinha, feito às sextas-feiras, e o cuscuz. Entre os doces, o mais lembrado foi o doce de leite, que em outros lugares se chama ambrosia, e o arroz doce com leite de coco também aparece entre os mais citados. A feira livre, aos domingos, segundas e quintas-feiras, concentra a venda de mandioca.",
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   },
+   {
+    "id": "souza-sena-nascimento-2024",
+    "locator": "p. 4, 6–7, 9–13"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "ibge_code": 2803609,
+  "name": "Laranjeiras",
+  "microregion": "Baixo Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2803708,
+  "name": "Macambira",
+  "microregion": "Agreste de Itabaiana",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2803807,
+  "name": "Malhada dos Bois",
+  "microregion": "Nossa Senhora das Dores",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2803906,
+  "name": "Malhador",
+  "microregion": "Agreste de Itabaiana",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804003,
+  "name": "Maruim",
+  "microregion": "Baixo Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804102,
+  "name": "Moita Bonita",
+  "microregion": "Agreste de Itabaiana",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804201,
+  "name": "Monte Alegre de Sergipe",
+  "microregion": "Sergipana do Sertão do São Francisco",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804300,
+  "name": "Muribeca",
+  "microregion": "Nossa Senhora das Dores",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804409,
+  "name": "Neópolis",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804458,
+  "name": "Nossa Senhora Aparecida",
+  "microregion": "Carira",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804508,
+  "name": "Nossa Senhora da Glória",
+  "microregion": "Sergipana do Sertão do São Francisco",
+  "mesoregion": "Sertão Sergipano",
+  "summary": "Em cinco comunidades rurais (Angico, Lagoa Bonita, São Clemente, São Gonçalo e Tanque de Pedra), 47 mulheres de 45 a 93 anos contaram suas receitas e mostraram seus cadernos de receitas a Lima, Santos e Silva (2020).",
+  "history": null,
+  "culture": "A festa da padroeira, em 15 de agosto, coincide com os frutos do umbuzeiro e pede buchada e cozido de bode, doce de batata de umbu, sorvete de umbu e umbuzada. Nas festas juninas, época da colheita do milho, entram o pé-de-moleque de puba, o mugunzá, os manuês, o arroz doce e a mudinha.",
+  "gastronomy": "As receitas mais citadas foram o doce de batata de umbu e o doce de palma, seguidos do pé-de-moleque, do cozido de bode, da feijoada sergipana, da buchada de bode e do pirão de capão com fava. Entre os temperos citados estão sal, cominho, pimenta e coentro. Nos 14 cadernos de receitas analisados, 44 das 203 receitas foram identificadas como regionais.",
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   },
+   {
+    "id": "lima-santos-silva-2020",
+    "locator": "p. 1928–1935"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "ibge_code": 2804607,
+  "name": "Nossa Senhora das Dores",
+  "microregion": "Nossa Senhora das Dores",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804706,
+  "name": "Nossa Senhora de Lourdes",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804805,
+  "name": "Nossa Senhora do Socorro",
+  "microregion": "Aracaju",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2804904,
+  "name": "Pacatuba",
+  "microregion": "Japaratuba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805000,
+  "name": "Pedra Mole",
+  "microregion": "Carira",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805109,
+  "name": "Pedrinhas",
+  "microregion": "Boquim",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805208,
+  "name": "Pinhão",
+  "microregion": "Carira",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805307,
+  "name": "Pirambu",
+  "microregion": "Japaratuba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805406,
+  "name": "Poço Redondo",
+  "microregion": "Sergipana do Sertão do São Francisco",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805505,
+  "name": "Poço Verde",
+  "microregion": "Tobias Barreto",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805604,
+  "name": "Porto da Folha",
+  "microregion": "Sergipana do Sertão do São Francisco",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805703,
+  "name": "Propriá",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805802,
+  "name": "Riachão do Dantas",
+  "microregion": "Agreste de Lagarto",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2805901,
+  "name": "Riachuelo",
+  "microregion": "Baixo Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2806008,
+  "name": "Ribeirópolis",
+  "microregion": "Carira",
+  "mesoregion": "Sertão Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2806107,
+  "name": "Rosário do Catete",
+  "microregion": "Baixo Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2806206,
+  "name": "Salgado",
+  "microregion": "Boquim",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2806305,
+  "name": "Santa Luzia do Itanhy",
+  "microregion": "Estância",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2806404,
+  "name": "Santana do São Francisco",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2806503,
+  "name": "Santa Rosa de Lima",
+  "microregion": "Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2806602,
+  "name": "Santo Amaro das Brotas",
+  "microregion": "Baixo Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2806701,
+  "name": "São Cristóvão",
+  "microregion": "Aracaju",
+  "mesoregion": "Leste Sergipano",
+  "summary": "Cidade de centro histórico colonial no estuário do Vaza-Barris, apresentada por Azevedo e Silveira (2016) como a quarta cidade mais antiga do Brasil. Sua doçaria, com a queijada à frente, é parte da festa de Nosso Senhor dos Passos.",
+  "history": "Azevedo e Silveira (2016) registram a chegada das ordens religiosas: jesuítas em 1597, capuchinhos em 1603, carmelitas em 1618–1619 e beneditinos em 1693. A Praça São Francisco foi inscrita pela UNESCO como patrimônio mundial em 2010, como o único conjunto do Brasil construído segundo as Ordenações Filipinas, no período da União Ibérica (1580–1640). O Palácio dos Governadores abriga o Museu Histórico de Sergipe desde 1960.",
+  "culture": "A festa de Nosso Senhor dos Passos acontece na Quaresma, no segundo fim de semana depois do Carnaval, com as procissões do Depósito e do Encontro. Leal e Aragão (2012) estudaram a doçaria vendida aos visitantes durante a festa: muitas vendedoras vêm dos povoados Pedreiras e Ilha Grande e também são marisqueiras. Azevedo e Silveira (2016) citam as doceiras do centro histórico e uma cooperativa de doces do povoado Cabrita.",
+  "gastronomy": "As fontes destacam a queijada, registrada como patrimônio imaterial de Sergipe em 2011, os briceletes das irmãs do Lar Imaculada Conceição, as bolachinhas de goma, as cocadas de forno, o beiju molhado, o sarolho, o pé-de-moleque e o má casado, ao lado de compotas e geleia de pimenta.",
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   },
+   {
+    "id": "azevedo-silveira-2016",
+    "locator": "p. 78–82"
+   },
+   {
+    "id": "leal-aragao-2012",
+    "locator": "p. 385, 388–394"
+   }
+  ],
+  "content_status": "published"
+ },
+ {
+  "ibge_code": 2806800,
+  "name": "São Domingos",
+  "microregion": "Agreste de Itabaiana",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2806909,
+  "name": "São Francisco",
+  "microregion": "Japaratuba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2807006,
+  "name": "São Miguel do Aleixo",
+  "microregion": "Nossa Senhora das Dores",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2807105,
+  "name": "Simão Dias",
+  "microregion": "Tobias Barreto",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2807204,
+  "name": "Siriri",
+  "microregion": "Cotinguiba",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2807303,
+  "name": "Telha",
+  "microregion": "Propriá",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2807402,
+  "name": "Tobias Barreto",
+  "microregion": "Tobias Barreto",
+  "mesoregion": "Agreste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2807501,
+  "name": "Tomar do Geru",
+  "microregion": "Boquim",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ },
+ {
+  "ibge_code": 2807600,
+  "name": "Umbaúba",
+  "microregion": "Boquim",
+  "mesoregion": "Leste Sergipano",
+  "summary": null,
+  "history": null,
+  "culture": null,
+  "gastronomy": null,
+  "references": [
+   {
+    "id": "ibge-localidades-se",
+    "locator": "código, nome, microrregião e mesorregião"
+   }
+  ],
+  "content_status": "pending"
+ }
+]
