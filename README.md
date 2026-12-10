@@ -12,11 +12,6 @@ medals and levels. It is not a delivery, booking or ordering app.
 Final project of *Programação para Dispositivos Móveis* (Bachelor in Information
 Systems, Instituto Federal de Sergipe, Campus Lagarto).
 
-> **Content rule.** No dish, origin, date, tradition, establishment or
-> coordinate enters the catalogue without a traceable source
-> ([docs/content_sources.md](docs/content_sources.md)). Demonstration data, if
-> ever needed, lives apart and is flagged as fictitious.
-
 All project-authored code, comments and documentation use British English
 (en-GB). Everything shown to the user of the app is in Brazilian Portuguese.
 
