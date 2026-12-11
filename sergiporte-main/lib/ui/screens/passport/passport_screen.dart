@@ -87,7 +87,8 @@ class _PassportBody extends StatelessWidget {
         if (visitedPlaces.isEmpty)
           const NoticeBox(
             icon: Icons.place_outlined,
-            text: 'Registre uma experiência em um município para ganhar o carimbo dele. São 75 municípios em Sergipe.',
+            text: 'Registre uma experiência em um município para ganhar o carimbo dele. O guia traz as '
+                'maiores cidades de Sergipe.',
           )
         else
           _StampGrid(stamps: visitedPlaces),

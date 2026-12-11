@@ -8,6 +8,7 @@ class CatalogueFacts {
     required this.dishesByCategory,
     required this.dishesByIngredient,
     required this.collections,
+    required this.municipalityCount,
   });
 
   static const CatalogueFacts empty = CatalogueFacts(
@@ -15,6 +16,7 @@ class CatalogueFacts {
     dishesByCategory: <String, Set<String>>{},
     dishesByIngredient: <String, Set<String>>{},
     collections: <String, Set<String>>{},
+    municipalityCount: 0,
   );
 
   /// Identifiers of the published dishes.
@@ -28,6 +30,10 @@ class CatalogueFacts {
 
   /// Frozen lists of dishes (for example, the initial collection).
   final Map<String, Set<String>> collections;
+
+  /// Number of municipalities in the catalogue (the largest cities of
+  /// Sergipe, not all 75).
+  final int municipalityCount;
 
   /// Categories of [dishId].
   Iterable<String> categoriesOf(String dishId) sync* {
@@ -154,9 +160,6 @@ abstract final class RewardRules {
 class RewardEngine {
   const RewardEngine(this.facts);
 
-  /// Number of municipalities of Sergipe (IBGE).
-  static const int municipalityCount = 75;
-
   final CatalogueFacts facts;
 
   static String dishStampId(String dishId) => 'dish:$dishId';
@@ -164,8 +167,8 @@ class RewardEngine {
   static String municipalityStampId(int ibgeCode) => 'municipality:$ibgeCode';
 
   /// Whether the catalogue allows [criterion] to be met at all. Medals that
-  /// depend on missing data (a category without enough sourced dishes, the
-  /// check-in) are neither shown nor granted.
+  /// depend on missing data (a category without enough sourced dishes, more
+  /// municipalities than the catalogue holds) are neither shown nor granted.
   bool isAvailable(AchievementCriterion criterion) {
     switch (criterion.type) {
       case AchievementCriterion.distinctDishes:
@@ -174,7 +177,7 @@ class RewardEngine {
         final Set<String> dishes = facts.dishesByCategory[criterion.category] ?? const <String>{};
         return criterion.count > 0 && dishes.length >= criterion.count;
       case AchievementCriterion.distinctMunicipalities:
-        return criterion.count > 0 && criterion.count <= municipalityCount;
+        return criterion.count > 0 && criterion.count <= facts.municipalityCount;
       case AchievementCriterion.anyCategoryComplete:
         return facts.dishesByCategory.values.any((Set<String> d) => d.isNotEmpty);
       case AchievementCriterion.dishWithIngredient:
@@ -183,7 +186,7 @@ class RewardEngine {
         final Set<String> collection = facts.collections[criterion.collection] ?? const <String>{};
         return collection.isNotEmpty && facts.publishedDishes.containsAll(collection);
       default:
-        // distinct_checkin_municipalities and unknown types.
+        // Unknown types.
         return false;
     }
   }

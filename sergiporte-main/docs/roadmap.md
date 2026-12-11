@@ -6,30 +6,32 @@ unstable (brief, section 18).
 
 ## Where the project stands
 
+Updated on 2026-12-10, for the presentation version.
+
 | Stage (brief, section 19) | Status | Evidence |
 |---|---|---|
-| 1. Planning | mostly done | brief analysed; requirements, architecture, data model, rules and navigation written (`docs/`) |
-| 2. Visual identity | partly done | palette, symbol, mosaic, typefaces, animation language, splash; missing: final display face, colour roles, logo lockups, app icon |
-| 3. Prototyping | not started | no screen besides splash and gallery |
-| 4. Modelling and persistence | designed | [database_design.md](database_design.md); no code |
-| 5. Gastronomic and cultural guide | not started | |
-| 6. Food diary | not started | |
-| 7. Passport | animations only | stamp, celebration, levels in the gallery |
-| 8. Maps | not started | |
-| 9. Tests and audit | not started | 39 tests written for Increment 1, never run |
-| 10. Delivery | not started | |
+| 1. Planning | done | requirements, architecture, data model, rules and navigation (`docs/`) |
+| 2. Visual identity | mostly done | palette, symbol, mosaic, typefaces, animation language, splash, app icon; missing: final display face, colour roles, logo lockups |
+| 3. Prototyping | done in code | 17 working screens |
+| 4. Modelling and persistence | done | SQLite schema, migrations, versioned seed import ([database_design.md](database_design.md)) |
+| 5. Gastronomic and cultural guide | done, small catalogue | 36 dishes, 3 festivities, 11 municipalities (ten largest cities and Indiaroba), five with text |
+| 6. Food diary | done | create, edit, delete, photo |
+| 7. Passport | done | XP, levels, stamps, medals |
+| 8. Maps | out of this version | |
+| 9. Tests and audit | partly done | 94 automated tests passing; manual audit not done |
+| 10. Delivery | in progress | presentation on 11 and 18 December 2026 |
 
-## Step 0: run what exists (first, before anything else)
+## Step 0: run what exists
 
-1. Install Flutter (stable) and Android Studio ([installation.md](installation.md)).
-2. `flutter create .`, `flutter pub get`, `dart run flutter_native_splash:create`.
-3. `flutter analyze` and `flutter test`; fix whatever fails.
-4. Run on a real phone; check the splash with and without "Remove animations".
-5. Record the results in [change_log.md](change_log.md).
-
-Done when: analyser clean, 39 tests green, splash checked on a device.
+Done: `flutter analyze` clean and 94 tests passing locally (Flutter 3.50.2) and
+on GitHub Actions, which also builds the APK. Still to do: run the simplified
+version on a real phone with [roteiro_de_teste.md](roteiro_de_teste.md).
 
 ## Increments to the MVP
+
+Increments 2 to 5 below are implemented (in a simplified form for the
+presentation, see [change_log.md](change_log.md)); the table is kept as the
+original plan.
 
 Rough sizes, for planning only: **S** about a day, **M** a few days, **L** a
 week or more of focused work.

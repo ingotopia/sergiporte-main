@@ -26,7 +26,6 @@ lib/ui/widgets/
 ├── sergiporte_wordmark.dart           "Sergi / porte." with masked line reveal
 └── mosaic_pattern.dart                decorative mosaic
 lib/ui/screens/splash/animated_splash_screen.dart
-lib/ui/screens/dev/animation_gallery_screen.dart   every movement, with a reduced-motion switch
 ```
 
 A choreography is a pure function of time, so it can be unit-tested without

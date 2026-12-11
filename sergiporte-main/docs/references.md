@@ -95,12 +95,12 @@ p. 1–12, 2022. DOI: <https://doi.org/10.1155/2022/2851044>.
 
 | Ref. | Identifier | Registry checked | Retraction or correction notice | Full text read |
 |---|---|---|---|---|
-| [1] | none | journal page | not checkable (no DOI) | no |
-| [2] | none | journal page | not checkable (no DOI) | no |
-| [3] | none | journal page | not checkable (no DOI) | no |
-| [4] | 10.17648/diversitas-journal-v5i3-1039 | Crossref | none recorded | no |
-| [5] | 10.24857/rgsa.v18n4-147 | Crossref | none recorded | abstract only |
-| [6] | 10.1590/S0103-20032014000300003 | Crossref | none recorded | no |
+| [1] | none | journal page | not checkable (no DOI) | yes (Increment 2) |
+| [2] | none | journal page | not checkable (no DOI) | yes (Increment 2) |
+| [3] | none | journal page | not checkable (no DOI) | yes (Increment 2) |
+| [4] | 10.17648/diversitas-journal-v5i3-1039 | Crossref | none recorded | yes (Increment 2) |
+| [5] | 10.24857/rgsa.v18n4-147 | Crossref | none recorded | yes (Increment 2) |
+| [6] | 10.1590/S0103-20032014000300003 | Crossref | none recorded | yes (Increment 2) |
 | [7] | 10.3390/heritage6080312 | Crossref | none recorded | no |
 | [8] | 10.1016/j.tourman.2016.11.020 | Crossref | none recorded | no |
 | [9] | 10.1177/13567667231188879 | Crossref | none recorded | no |
@@ -112,6 +112,9 @@ Listed in the brief (section 22). They complement the literature and are never
 classified as peer-reviewed articles.
 
 * IBGE — Sergipe: <https://www.ibge.gov.br/cidades-e-estados/se.html>
+* IBGE — Censo Demográfico 2022, população residente (SIDRA, tabela 4709):
+  <https://sidra.ibge.gov.br/tabela/4709>. Queried on 2026-12-10 to choose the
+  ten most populous municipalities kept in the catalogue.
 * IBGE — Malhas territoriais:
   <https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/15774-malhas.html>
 * IPHAN — Superintendência em Sergipe:

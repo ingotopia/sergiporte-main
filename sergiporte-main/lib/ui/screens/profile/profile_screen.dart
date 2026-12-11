@@ -87,7 +87,7 @@ class ProfileScreen extends StatelessWidget {
                     child: Text(
                       '${passport.experienceCount} ${passport.experienceCount == 1 ? 'experiência' : 'experiências'} · '
                       '${passport.dishesTried} de ${passport.publishedDishes} pratos do catálogo · '
-                      '${passport.municipalitiesVisited} de 75 municípios · '
+                      '${passport.municipalitiesVisited} de ${passport.municipalityStamps.length} municípios · '
                       '${passport.stampsUnlocked} carimbos',
                       style: Theme.of(context).textTheme.bodyMedium,
                     ),

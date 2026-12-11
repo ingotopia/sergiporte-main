@@ -175,6 +175,36 @@ void main() {
       expect(imported, isTrue);
       expect((await services.catalogue.dishes()).map((DishListItem d) => d.id), <String>['queijada']);
     });
+
+    /// Version 2 of the fixture with only São Cristóvão and the first medal.
+    Map<String, Object?> shrunkFixture() {
+      final Map<String, Object?> files = _fixture(version: 2);
+      files['municipalities.json'] = (files['municipalities.json']! as List<Object?>).take(1).toList();
+      files['achievements.json'] = (files['achievements.json']! as List<Object?>).take(1).toList();
+      return files;
+    }
+
+    test('a new version removes municipalities and medals that left the seed', () async {
+      await SeedImporter(load: _loader(shrunkFixture())).importIfNeeded(services.database);
+      expect((await services.catalogue.municipalities()).single.municipality.name, 'São Cristóvão');
+      expect(await services.database.query('stamp', where: "kind = 'municipality'"), hasLength(1));
+      expect(
+        (await services.database.query('achievement')).map((Map<String, Object?> r) => r['id']),
+        <String>['primeira-garfada'],
+      );
+      expect((await services.passport.load()).municipalityStamps, hasLength(1));
+    });
+
+    test('a municipality in the diary is kept when it leaves the seed', () async {
+      await services.experiences.save(
+        ExperienceDraft(occurredAt: DateTime(2026, 12, 9, 12), municipalityCode: 2803500),
+      );
+      await SeedImporter(load: _loader(shrunkFixture())).importIfNeeded(services.database);
+      expect(
+        (await services.catalogue.municipalities()).map((MunicipalityListItem m) => m.municipality.name),
+        <String>['Lagarto', 'São Cristóvão'],
+      );
+    });
   });
 
   group('search (BR-31, BR-32)', () {

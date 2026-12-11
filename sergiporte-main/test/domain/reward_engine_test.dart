@@ -16,6 +16,7 @@ const CatalogueFacts _facts = CatalogueFacts(
   collections: <String, Set<String>>{
     'colecao-inicial': <String>{'queijada', 'bolo-de-macaxeira', 'caranguejo', 'cuscuz'},
   },
+  municipalityCount: 11,
 );
 
 const List<AchievementRule> _medals = <AchievementRule>[
@@ -48,8 +49,8 @@ const List<AchievementRule> _medals = <AchievementRule>[
     criterion: AchievementCriterion(type: AchievementCriterion.collectionComplete, collection: 'colecao-inicial'),
   ),
   AchievementRule(
-    id: 'cinco-estrelas',
-    criterion: AchievementCriterion(type: AchievementCriterion.distinctCheckinMunicipalities, count: 5),
+    id: 'vinte-municipios',
+    criterion: AchievementCriterion(type: AchievementCriterion.distinctMunicipalities, count: 20),
   ),
 ];
 
@@ -179,7 +180,8 @@ void main() {
     const RewardEngine engine = RewardEngine(_facts);
 
     test('hides medals that the catalogue cannot support', () {
-      // Only one dish in "mangue", three needed; check-in does not exist yet.
+      // Only one dish in "mangue", three needed; 20 municipalities asked, the
+      // catalogue holds 11.
       expect(engine.isAvailable(_medals[2].criterion), isFalse);
       expect(engine.isAvailable(_medals[7].criterion), isFalse);
     });

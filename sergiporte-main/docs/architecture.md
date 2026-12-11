@@ -88,7 +88,7 @@ lib/
 ├── data/                    + models/, repositories/, services/
 ├── domain/                  + gamification/
 └── ui/
-    ├── screens/             splash/, dev/ (gallery)        + home/, explore/, dish/, ...
+    ├── screens/             splash/                        + home/, explore/, dish/, ...
     ├── viewmodels/          +
     └── widgets/             five_stars_symbol, sergiporte_loader, sergiporte_wordmark,
                              mosaic_pattern                 + the components of the brief, section 15

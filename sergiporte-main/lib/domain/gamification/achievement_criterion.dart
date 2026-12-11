@@ -8,9 +8,10 @@
 /// * `distinct_municipalities`: experiences in [count] municipalities;
 /// * `any_category_complete`: every dish of some category recorded;
 /// * `dish_with_ingredient`: [count] different dishes made with [ingredient];
-/// * `collection_complete`: every dish of the frozen list [collection];
-/// * `distinct_checkin_municipalities`: geographic check-ins in [count]
-///   municipalities (needs check-in, which is not available yet).
+/// * `collection_complete`: every dish of the frozen list [collection].
+///
+/// Any other type is unknown to the engine: the medal is neither shown nor
+/// granted.
 class AchievementCriterion {
   const AchievementCriterion({
     required this.type,
@@ -36,8 +37,6 @@ class AchievementCriterion {
   static const String anyCategoryComplete = 'any_category_complete';
   static const String dishWithIngredient = 'dish_with_ingredient';
   static const String collectionComplete = 'collection_complete';
-  static const String distinctCheckinMunicipalities =
-      'distinct_checkin_municipalities';
 
   final String type;
   final int count;

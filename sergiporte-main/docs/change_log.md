@@ -2,6 +2,67 @@
 
 Newest first. Each entry says what changed, what was verified and what was not.
 
+## 2026-12-10 — Presentation version (simplified)
+
+### Changed
+
+* **Municipalities:** the catalogue keeps 11 of the 75 municipalities: the ten
+  most populous in the 2022 census (IBGE, SIDRA table 4709: Aracaju, Nossa
+  Senhora do Socorro, Itabaiana, Lagarto, São Cristóvão, Estância, Tobias
+  Barreto, Simão Dias, Barra dos Coqueiros, Nossa Senhora da Glória) and
+  Indiaroba, which the mangaba content depends on. New reference
+  `ibge-censo-2022-populacao`, cited by the ten cities. Catalogue version 3.
+* The municipality total is read from the database (`CatalogueFacts.municipalityCount`)
+  instead of a fixed 75; screens show the real total.
+* The seed importer deletes municipalities and medals that left the seed,
+  except those that a diary record or an unlocked stamp or medal points to.
+* Explorar has three tabs: the empty Estabelecimentos tab was removed (the
+  schema and the detail pages still support establishments).
+* The developer animation gallery and its link in *Sobre* were removed.
+* Medals "Raízes da terra" (no *tradicionais* category) and "Cinco estrelas"
+  (no check-in) were removed, with the check-in criterion type.
+* `analysis_options.yaml`: `build/` and `android/` excluded (added by
+  `flutter pub get`).
+* `documentacao/`: the code walkthrough now covers the whole app (69 files,
+  10,389 lines, 589 excerpts), including the screens and the data tests.
+
+### Verified
+
+* `flutter analyze`: no issues; `flutter test`: 94 cases pass (Flutter 3.50.2,
+  Linux). Two new repository tests cover the importer clean-up.
+* The documentation generator covers every Dart file and every cross-reference
+  resolves.
+
+### Not verified
+
+* Release APK not built locally; no manual run on a phone.
+* The LaTeX documentation and slides were regenerated but not compiled (no
+  LaTeX installation); the PDFs in the repository are the previous ones.
+
+## Increment 2 — Guide, diary and passport
+
+Recorded afterwards from `PARA_CONTINUAR.md`; the date is in the GitHub
+history.
+
+### Added
+
+* SQLite database (schema, migrations, versioned import of `assets/data/*.json`).
+* Onboarding (first run only), Início, Explorar (search by name or ingredient
+  and filters), dish, municipality and festivity pages with sources.
+* Diary of experiences: create, edit and delete, with a photo from the camera
+  or the gallery.
+* Passport: XP, five levels, dish and municipality stamps, medals.
+* Profile: nickname, favourites, references, privacy, *Sobre*, *Apagar meus
+  dados*.
+* Catalogue content: 36 dishes, 3 festivities and 5 municipality texts, from
+  six articles read in full with the page of each claim.
+* GitHub Actions workflow: analysis, tests and APK on every push.
+
+### Verified
+
+* On GitHub Actions: `flutter analyze` clean, 92 tests passing, release APK
+  built.
+
 ## 2026-12-08 — Code walkthrough in Portuguese
 
 ### Added

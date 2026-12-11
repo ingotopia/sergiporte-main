@@ -5,15 +5,15 @@ current state for a finished one.
 
 ## Environment
 
-* **No Flutter run yet.** The Flutter SDK, pub.dev and GitHub downloads were
-  blocked where Increment 1 was written. The code has not been compiled,
-  analysed, tested or run on a device. Type errors, lints and runtime
-  behaviour are unverified ([testing.md](testing.md)).
+* **Analysed and tested, not hand-tested.** `flutter analyze` is clean and the
+  94 automated tests pass locally (Flutter 3.50.2) and on GitHub Actions
+  ([testing.md](testing.md)). The simplified version has not been run by hand
+  on a phone yet; [roteiro_de_teste.md](roteiro_de_teste.md) is the script.
 * **No device testing.** Performance on modest Android phones, TalkBack and
   font scaling have not been checked on hardware.
-* **Platform folders absent.** `android/` and `ios/` are generated on the
-  developer's machine with `flutter create .`; Android and iOS settings
-  (permissions, backup, icons) are therefore not in the repository yet.
+* **Platform folders absent.** `android/` and `ios/` are generated with
+  `flutter create .` (the CI does it for Android); Android and iOS settings
+  (permissions, backup) are therefore not in the repository yet.
 
 ## Identity
 
@@ -28,14 +28,17 @@ current state for a finished one.
 
 ## Content and research
 
-* **No catalogue content.** No dish, municipality text, festivity or
+* **Small catalogue by choice.** 36 dishes, 3 festivities and 11
+  municipalities: the ten most populous of Sergipe in the 2022 census plus
+  Indiaroba, which the mangaba content depends on. Five municipalities have
+  sourced text; the other six show the "content in preparation" notice. No
   establishment is registered ([content_sources.md](content_sources.md)).
-* **References checked, not read.** The ten starting references exist and their
-  metadata were confirmed; their full texts were not read, so they do not yet
-  support any specific claim. Three of them have no DOI and show conflicting
-  dates on their journal pages ([references.md](references.md)).
-* **IBGE data not obtained.** Municipality list, codes and the municipal mesh
-  still have to be downloaded and converted.
+* **Six references read, four not.** References [1] to [6] were read in full
+  and support every claim of the catalogue; [7] to [10] were checked for
+  existence and metadata only ([references.md](references.md)).
+* **IBGE mesh not obtained.** Names, codes and population come from IBGE; the
+  municipal mesh for maps was not downloaded, since maps are out of this
+  version.
 * **No user evaluation.** Nothing is known about usability, engagement or
   learning; no study has been run and none is claimed.
 
@@ -47,6 +50,13 @@ current state for a finished one.
 * What happens to rewards when a record is deleted; the name clash of
   *Explorador sergipano* ([gamification.md](gamification.md)).
 * Android automatic backup ([privacy.md](privacy.md)).
+
+## Out of this version (simplified for the presentation)
+
+* All 75 municipalities: only the ten largest cities and Indiaroba.
+* The Estabelecimentos tab of Explorar, the developer animation gallery, and
+  the medals "Raízes da terra" and "Cinco estrelas".
+* Maps, location check-in and dish photos.
 
 ## By design
 

@@ -142,7 +142,7 @@ class _HomeBody extends StatelessWidget {
                           ),
                           Expanded(
                             child: CounterTile(
-                              value: '${passport.municipalitiesVisited}/75',
+                              value: '${passport.municipalitiesVisited}/${passport.municipalityStamps.length}',
                               label: 'municípios',
                               onRed: true,
                             ),
@@ -212,14 +212,14 @@ class _HomeBody extends StatelessWidget {
         _Shortcut(
           icon: Icons.place_outlined,
           title: 'Municípios',
-          subtitle: 'Os 75 municípios de Sergipe',
+          subtitle: 'As maiores cidades de Sergipe',
           onTap: () => onOpenExplore(1),
         ),
         _Shortcut(
           icon: Icons.celebration_outlined,
           title: 'Tradições e festividades',
           subtitle: data.festivityCount == 1 ? '1 festividade' : '${data.festivityCount} festividades',
-          onTap: () => onOpenExplore(3),
+          onTap: () => onOpenExplore(2),
         ),
         _Shortcut(
           icon: Icons.menu_book_outlined,

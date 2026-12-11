@@ -4,7 +4,6 @@ import '../../../core/theme/app_colours.dart';
 import '../../widgets/common.dart';
 import '../../widgets/five_stars_symbol.dart';
 import '../../widgets/sergiporte_wordmark.dart';
-import '../dev/animation_gallery_screen.dart';
 
 /// About, credits and licences.
 class AboutScreen extends StatelessWidget {
@@ -34,7 +33,9 @@ class AboutScreen extends StatelessWidget {
             title: 'O que é',
             text: 'Um guia gastronômico e cultural de Sergipe com um passaporte digital: você descobre '
                 'pratos, municípios e tradições, registra as suas experiências e coleciona carimbos e '
-                'medalhas. Tudo funciona sem internet e fica guardado no seu aparelho.',
+                'medalhas. O guia traz as dez cidades mais populosas do estado (IBGE, Censo 2022) e '
+                'Indiaroba, onde as fontes do guia estudam as catadoras de mangaba. Tudo funciona '
+                'sem internet e fica guardado no seu aparelho.',
           ),
           const InfoBlock(
             title: 'Compromisso com as fontes',
@@ -59,15 +60,6 @@ class AboutScreen extends StatelessWidget {
                 'SIL Open Font License 1.1.',
           ),
           const SectionHeader('Mais'),
-          ListTile(
-            leading: const Icon(Icons.auto_awesome_outlined),
-            title: const Text('Linguagem das estrelas'),
-            subtitle: const Text('Os movimentos do símbolo usados no app'),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () => Navigator.of(context).push<void>(
-              MaterialPageRoute<void>(builder: (BuildContext context) => const AnimationGalleryScreen()),
-            ),
-          ),
           ListTile(
             leading: const Icon(Icons.description_outlined),
             title: const Text('Licenças de software'),

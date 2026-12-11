@@ -5,8 +5,10 @@ Five sections in a bottom navigation bar (master brief, section 5):
 shell, so the deepest page is two steps from a tab. The diary is reachable from
 the passport and from the profile.
 
-> **Status.** Increment 1 has the first two boxes of the diagram: the animated
-> splash, which opens the animation gallery in place of the shell.
+> **Status (2026-12-10).** Implemented with four tabs: Início, Explorar,
+> Passaporte and Perfil. The Mapa tab is out of this version, and Explorar has
+> three sections (Sabores, Municípios, Tradições): Estabelecimentos was removed
+> for the presentation.
 
 ## Diagram
 

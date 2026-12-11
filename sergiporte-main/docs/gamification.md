@@ -7,9 +7,10 @@ anyone who ignores the game (master brief, section 7).
 
 Five mechanics: stamps, medals, experience points (XP), levels and challenges.
 
-> **Status.** The visual side exists (stamp, celebration and level animations
-> in the gallery). The rules below are the design for the rewards engine
-> (`lib/domain/gamification/`), to be implemented as pure Dart with unit tests.
+> **Status (2026-12-10).** Implemented in `lib/domain/gamification/` as pure
+> Dart with unit tests. For the presentation, two medals were removed:
+> "Raízes da terra" (no *tradicionais* category) and "Cinco estrelas" (no
+> check-in).
 
 ## Stamps
 

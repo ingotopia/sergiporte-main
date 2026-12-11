@@ -12,6 +12,18 @@
   "note": "Nomes, códigos IBGE, microrregiões e mesorregiões dos 75 municípios."
  },
  {
+  "id": "ibge-censo-2022-populacao",
+  "authors": "INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE)",
+  "title": "Censo Demográfico 2022: população residente (SIDRA, tabela 4709)",
+  "year": 2023,
+  "venue": "Sistema IBGE de Recuperação Automática (SIDRA)",
+  "doi": null,
+  "url": "https://sidra.ibge.gov.br/tabela/4709",
+  "source_type": "institutional_document",
+  "accessed_on": "2026-12-10",
+  "note": "População dos municípios de Sergipe; critério para escolher as dez cidades mais populosas do guia."
+ },
+ {
   "id": "castro-santos-2012",
   "authors": "CASTRO, Fernanda Meneses de Miranda; SANTOS, Juliana Gomes Marinho dos",
   "title": "A cultura gastronômica como atrativo turístico: um relato de experiência de um recorte em restaurantes de Aracaju-SE",

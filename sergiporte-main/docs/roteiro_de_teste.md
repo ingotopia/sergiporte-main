@@ -24,9 +24,9 @@ Este roteiro é para quem vai testar o app num celular Android. São cerca de
 | 6 | Abrir **Queijada** | Faixa vermelha com o nome, "Característico de Sergipe, segundo as fontes", ingredientes citados, municípios, festividade e referências com a página de cada fonte |
 | 7 | Tocar numa referência | Abre o artigo no navegador (precisa de internet) |
 | 8 | Tocar no coração do prato | O coração fica cheio; o prato aparece em **Perfil** › **Favoritos** |
-| 9 | Em **Explorar** › **Municípios**, abrir **Lagarto** | Texto sobre a comida da cidade, com as fontes |
+| 9 | Em **Explorar** › **Municípios**, ver a lista e abrir **Lagarto** | Onze municípios (as dez maiores cidades de Sergipe e Indiaroba); Lagarto tem texto sobre a comida da cidade, com as fontes |
 | 10 | Abrir um município sem conteúdo, como **Itabaiana** | Aviso honesto de que o conteúdo está em preparação, sem texto inventado |
-| 11 | Abrir **Explorar** › **Estabelecimentos** | Aviso de que ainda não há estabelecimentos verificados (nenhum fictício) |
+| 11 | Buscar `indiaroba` em **Explorar** › **Municípios** | O resumo diz "1 município encontrado" |
 | 12 | Abrir **Explorar** › **Tradições** | Três festividades; abrir uma mostra os pratos ligados a ela |
 | 13 | Num prato, tocar em **Registrar experiência**, escolher um município, dar uma nota, adicionar uma foto (câmera ou galeria) e **Salvar experiência** | O app pede permissão para a câmera ou a galeria; depois de salvar, aparece a animação do carimbo com os pontos ganhos |
 | 14 | Abrir **Passaporte** | Nível, pontos (XP), carimbos do prato e do município e as medalhas |
@@ -49,12 +49,11 @@ Para cada problema, anote:
 
 ## O que esta versão ainda não tem
 
-* **Mapa e check-in por localização:** fora desta versão, por isso a medalha
-  "Cinco estrelas" não aparece.
-* **Estabelecimentos:** nenhum ainda, porque cada um precisa ser verificado antes
-  de entrar no app.
-* **Conteúdo:** só 5 dos 75 municípios têm texto: Aracaju, Indiaroba, Lagarto,
-  Nossa Senhora da Glória e São Cristóvão. Os outros mostram o aviso de conteúdo
-  em preparação.
+* **Mapa e check-in por localização:** fora desta versão.
+* **Estabelecimentos:** fora desta versão; a aba saiu de **Explorar**.
+* **Municípios:** o guia traz só as dez cidades mais populosas (Censo 2022 do
+  IBGE) e Indiaroba, e não os 75 municípios. Cinco têm texto: Aracaju,
+  Indiaroba, Lagarto, Nossa Senhora da Glória e São Cristóvão. As outras seis
+  mostram o aviso de conteúdo em preparação.
 * **Fotos dos pratos:** nenhuma ainda, porque o app só mostra fotos com autor e
   licença.

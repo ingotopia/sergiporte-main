@@ -313,18 +313,6 @@ class CatalogueRepository {
     );
   }
 
-  Future<List<Establishment>> establishments({String query = ''}) async {
-    final String normalised = normaliseForSearch(query);
-    final List<Map<String, Object?>> rows = await _db.rawQuery(
-      'SELECT e.*, m.name AS municipality_name FROM establishment e '
-      'JOIN municipality m ON m.ibge_code = e.municipality_code '
-      'WHERE e.is_demo = 0 ${normalised.isEmpty ? '' : 'AND e.name_search LIKE ?'} '
-      'ORDER BY e.name_search',
-      normalised.isEmpty ? <Object?>[] : <Object?>['%$normalised%'],
-    );
-    return rows.map(Establishment.fromMap).toList();
-  }
-
   Future<List<BibliographicReference>> references() async {
     final List<Map<String, Object?>> rows =
         await _db.query('bibliographic_reference', orderBy: 'authors, year');
@@ -379,11 +367,14 @@ class CatalogueRepository {
     final Set<String> initial = meta.isEmpty
         ? published
         : (meta.first['value']! as String).split(',').where((String s) => s.isNotEmpty).toSet();
+    final int municipalities =
+        Sqflite.firstIntValue(await db.rawQuery('SELECT COUNT(*) FROM municipality')) ?? 0;
     return CatalogueFacts(
       publishedDishes: published,
       dishesByCategory: byCategory,
       dishesByIngredient: byIngredient,
       collections: <String, Set<String>>{'colecao-inicial': initial},
+      municipalityCount: municipalities,
     );
   }
 

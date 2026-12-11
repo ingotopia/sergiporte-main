@@ -38,7 +38,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   static const List<_OnboardingPage> _content = <_OnboardingPage>[
     _OnboardingPage(
       title: 'Descubra Sergipe',
-      text: 'Pratos, municípios e tradições dos 75 municípios do estado, com as fontes de cada '
+      text: 'Pratos e tradições das maiores cidades do estado, com as fontes de cada '
           'informação. Funciona sem internet.',
       choreography: GatherChoreography(),
       duration: SergiporteMotion.gather,

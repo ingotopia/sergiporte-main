@@ -38,7 +38,8 @@ class CatalogueSeed {
 /// catalogue rows are updated in place or inserted (no `INSERT OR REPLACE`,
 /// which would delete rows that the diary refers to), association tables are
 /// rebuilt, and dishes or festivities missing from the new seed are marked
-/// `withdrawn` instead of deleted.
+/// `withdrawn` instead of deleted. Municipalities and medals missing from the
+/// seed are deleted only when no user data points to them.
 class SeedImporter {
   SeedImporter({required this.load});
 
@@ -280,10 +281,54 @@ class SeedImporter {
       }, 'id = ?', <Object?>[a['id']]);
     }
 
+    await _pruneMunicipalities(db, seed);
+    await _pruneAchievements(db, seed);
+
     await _upsert(db, 'app_meta', <String, Object?>{'key': 'catalogue_version', 'value': '${seed.version}'},
         'key = ?', <Object?>['catalogue_version']);
     await _upsert(db, 'app_meta', <String, Object?>{'key': 'catalogue_imported_at', 'value': now},
         'key = ?', <Object?>['catalogue_imported_at']);
+  }
+
+  /// Removes the municipalities that left the seed (the catalogue keeps only
+  /// the largest cities), with their locked stamps. A municipality that the
+  /// diary or an unlocked stamp still points to is kept.
+  static Future<void> _pruneMunicipalities(DatabaseExecutor db, CatalogueSeed seed) async {
+    final List<Object?> codes =
+        seed.municipalities.map((Map<String, dynamic> m) => '${(m['ibge_code'] as num).toInt()}').toList();
+    await db.delete(
+      'stamp',
+      where: "kind = 'municipality' AND ${_notIn('subject_id', codes)} "
+          'AND id NOT IN (SELECT stamp_id FROM unlocked_stamp)',
+      whereArgs: codes,
+    );
+    await db.delete(
+      'municipality',
+      where: "${_notIn('CAST(ibge_code AS TEXT)', codes)} "
+          'AND ibge_code NOT IN (SELECT municipality_code FROM experience WHERE municipality_code IS NOT NULL) '
+          "AND NOT EXISTS (SELECT 1 FROM stamp s WHERE s.kind = 'municipality' "
+          'AND s.subject_id = CAST(ibge_code AS TEXT))',
+      whereArgs: codes,
+    );
+  }
+
+  /// Removes the medals that left the seed, unless one was already earned.
+  static Future<void> _pruneAchievements(DatabaseExecutor db, CatalogueSeed seed) async {
+    final List<Object?> ids = seed.achievements.map((Map<String, dynamic> a) => a['id']).toList();
+    await db.delete(
+      'achievement',
+      where: "${_notIn('id', ids)} AND id NOT IN (SELECT achievement_id FROM unlocked_achievement)",
+      whereArgs: ids,
+    );
+  }
+
+  /// SQL condition "[column] is not one of [values]", with one placeholder per
+  /// value; always true for an empty list (`NOT IN ()` is not valid SQL).
+  static String _notIn(String column, List<Object?> values) {
+    if (values.isEmpty) {
+      return '1 = 1';
+    }
+    return '$column NOT IN (${List<String>.filled(values.length, '?').join(', ')})';
   }
 
   Future<List<Map<String, dynamic>>> _list(String file) async {

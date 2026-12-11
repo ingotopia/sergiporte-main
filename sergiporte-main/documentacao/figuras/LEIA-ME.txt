@@ -1,2 +1,0 @@
-Copie aqui o logotipo do IFS com o nome logo-ifs.jpg (o mesmo das documentações
-do fl-redes-moveis e do MOREA). A capa o encontra sozinha; sem ele, ela sai sem o logotipo.

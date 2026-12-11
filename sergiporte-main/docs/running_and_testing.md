@@ -2,36 +2,24 @@
 
 Assumes the setup in [installation.md](installation.md) is done.
 
-## What the app shows today (Increment 1)
+## What the app shows today
 
 1. The native splash: plain brand red.
 2. The animated splash: the four corner stars gather, the centre star pops in,
    the mosaic assembles at the top right, "Sergi" and "porte." rise from their
    masks and the tagline *SEU PASSAPORTE DE SABORES* fades in.
-3. A cross-fade into the **animation gallery** (*Linguagem das estrelas*), with
-   the symbol flying into its app bar. The gallery stands in for the home
-   screen until the shell exists.
-
-The gallery has a **Reduzir movimento** switch and one section per movement:
-
-| Section | Try |
-|---|---|
-| Abertura | choose a simulated loading time (*Imediato*, *1,2 s*, *4 s*) and tap *Ver abertura* |
-| Reunir | *Repetir* |
-| Ciranda | the loader running next to "Carregando receitas…" |
-| Pulso | the stars light up in turn without moving: the discreet loader for small areas |
-| Carimbar | *Carimbar*: drop, impact (vibration on phones with haptics), settle |
-| Celebrar | *Celebrar* |
-| Constelação | *Subir de nível* through the five level names, *Recomeçar* |
-| Marca e títulos | the symbol next to the wordmark, and a display headline |
+3. On the first run, the three-page onboarding; afterwards, straight into the
+   shell, with the symbol flying into the header of **Início**.
+4. The shell: **Início**, **Explorar** (Sabores, Municípios, Tradições),
+   **Passaporte** and **Perfil**. The step-by-step check is
+   [roteiro_de_teste.md](roteiro_de_teste.md).
 
 ## Reduced motion
 
 Android: *Configurações › Acessibilidade › Remover animações* (the menu name
 varies by manufacturer). With it on, restart the app: the splash shows its final
 frame and closes as soon as the app is ready, loaders only fade, one-shot
-movements jump to their final pose. The gallery switch simulates the same
-setting without leaving the app.
+movements jump to their final pose.
 
 ## Hot reload and restart
 

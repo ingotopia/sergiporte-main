@@ -6,7 +6,7 @@ import '../../data/models/catalogue_models.dart';
 import '../../data/repositories/catalogue_repository.dart';
 import '../../data/services/device_services.dart';
 
-/// State of the Explorar section: one search box for the four lists, the
+/// State of the Explorar section: one search box for the three lists, the
 /// filters of the Sabores list and the results.
 class ExploreViewModel extends ChangeNotifier {
   ExploreViewModel(this._catalogue, this._changes) {
@@ -32,7 +32,6 @@ class ExploreViewModel extends ChangeNotifier {
   List<DishListItem> dishes = const <DishListItem>[];
   List<MunicipalityListItem> municipalities = const <MunicipalityListItem>[];
   List<Festivity> festivities = const <Festivity>[];
-  List<Establishment> establishments = const <Establishment>[];
 
   String get query => _query;
   Set<String> get categoryIds => Set<String>.unmodifiable(_categoryIds);
@@ -96,7 +95,6 @@ class ExploreViewModel extends ChangeNotifier {
     final List<DishListItem> newDishes = await _catalogue.dishes(filter);
     final List<MunicipalityListItem> newMunicipalities = await _catalogue.municipalities(query: _query);
     final List<Festivity> newFestivities = await _catalogue.festivities(query: _query);
-    final List<Establishment> newEstablishments = await _catalogue.establishments(query: _query);
     // A newer search started meanwhile: drop these results.
     if (_disposed || generation != _generation) {
       return;
@@ -105,7 +103,6 @@ class ExploreViewModel extends ChangeNotifier {
     dishes = newDishes;
     municipalities = newMunicipalities;
     festivities = newFestivities;
-    establishments = newEstablishments;
     loading = false;
     notifyListeners();
   }

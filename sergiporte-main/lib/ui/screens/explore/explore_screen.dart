@@ -11,13 +11,12 @@ import '../../widgets/common.dart';
 import '../../widgets/picker_sheet.dart';
 import '../../widgets/sergiporte_loader.dart';
 
-/// Explorar (master brief, section 6.3): Sabores, Municípios,
-/// Estabelecimentos and Tradições e festividades, with one search box that
-/// ignores case and accents.
+/// Explorar (master brief, section 6.3): Sabores, Municípios and Tradições e
+/// festividades, with one search box that ignores case and accents.
 class ExploreScreen extends StatelessWidget {
   const ExploreScreen({super.key, required this.sectionRequests});
 
-  /// Lets the home screen open a given section (0 to 3).
+  /// Lets the home screen open a given section (0 to 2).
   final ValueListenable<int> sectionRequests;
 
   @override
@@ -40,7 +39,7 @@ class _ExploreView extends StatefulWidget {
 }
 
 class _ExploreViewState extends State<_ExploreView> with SingleTickerProviderStateMixin {
-  late final TabController _tabs = TabController(length: 4, vsync: this);
+  late final TabController _tabs = TabController(length: 3, vsync: this);
   final TextEditingController _search = TextEditingController();
 
   @override
@@ -50,7 +49,7 @@ class _ExploreViewState extends State<_ExploreView> with SingleTickerProviderSta
   }
 
   void _openRequestedSection() {
-    _tabs.animateTo(widget.sectionRequests.value.clamp(0, 3));
+    _tabs.animateTo(widget.sectionRequests.value.clamp(0, _tabs.length - 1));
   }
 
   @override
@@ -102,7 +101,6 @@ class _ExploreViewState extends State<_ExploreView> with SingleTickerProviderSta
                 tabs: const <Widget>[
                   Tab(text: 'Sabores'),
                   Tab(text: 'Municípios'),
-                  Tab(text: 'Estabelecimentos'),
                   Tab(text: 'Tradições'),
                 ],
               ),
@@ -117,7 +115,6 @@ class _ExploreViewState extends State<_ExploreView> with SingleTickerProviderSta
               children: <Widget>[
                 _DishesTab(model: model),
                 _MunicipalitiesTab(model: model),
-                _EstablishmentsTab(model: model),
                 _FestivitiesTab(model: model),
               ],
             ),
@@ -244,9 +241,9 @@ class _MunicipalitiesTab extends StatelessWidget {
           return Padding(
             padding: const EdgeInsets.fromLTRB(20, 12, 20, 4),
             child: Text(
-              '${model.municipalities.length} municípios'
+              '${_summary(model.municipalities.length, searching: model.query.isNotEmpty)}'
               '${withContent > 0 ? ' · $withContent com conteúdo cultural publicado' : ''}. '
-              'Nomes e códigos: IBGE.',
+              'Nomes, códigos e população: IBGE, Censo 2022.',
               style: Theme.of(context).textTheme.bodySmall?.copyWith(color: AppColours.muted),
             ),
           );
@@ -259,39 +256,14 @@ class _MunicipalitiesTab extends StatelessWidget {
       },
     );
   }
-}
 
-class _EstablishmentsTab extends StatelessWidget {
-  const _EstablishmentsTab({required this.model});
-
-  final ExploreViewModel model;
-
-  @override
-  Widget build(BuildContext context) {
-    if (model.establishments.isEmpty) {
-      return const SingleChildScrollView(
-        child: EmptyState(
-          icon: Icons.storefront_outlined,
-          title: 'Estabelecimentos em preparação',
-          message: 'O Sergiporte só mostra restaurantes, mercados, feiras e produtores depois de '
-              'verificar endereço e o que é servido, com data e forma da verificação. Nenhum '
-              'estabelecimento fictício é exibido.',
-        ),
-      );
+  /// "11 municípios no guia, ..." for the full list; "1 município
+  /// encontrado" or "2 municípios encontrados" while searching.
+  static String _summary(int count, {required bool searching}) {
+    if (!searching) {
+      return '$count municípios no guia, entre eles as maiores cidades de Sergipe';
     }
-    return ListView(
-      padding: const EdgeInsets.only(bottom: 24),
-      children: <Widget>[
-        for (final Establishment e in model.establishments)
-          ListTile(
-            leading: const Icon(Icons.storefront_outlined),
-            title: Text(e.name),
-            subtitle: Text('${e.kindLabel} · ${e.municipalityName ?? ''}\nVerificado em ${e.verifiedOn}'),
-            isThreeLine: true,
-            onTap: () => AppRoutes.municipality(context, e.municipalityCode),
-          ),
-      ],
-    );
+    return count == 1 ? '1 município encontrado' : '$count municípios encontrados';
   }
 }
 

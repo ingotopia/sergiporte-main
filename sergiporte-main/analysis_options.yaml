@@ -4,6 +4,8 @@ analyzer:
   exclude:
     # Snapshot of the code documented in documentacao/ (not part of the app).
     - documentacao/**
+    - build/**
+    - android/**
   errors:
     # Flutter 3.47 deprecated `package:flutter/material.dart` in favour of the
     # separate `material_ui` package. The app keeps the framework import so

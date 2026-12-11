@@ -23,15 +23,11 @@ apply as the features arrive.
       symbol is never shown whole before it gathers.
 - [ ] The four corner stars arrive before the centre star; "Sergi" then
       "porte." rise; the tagline *SEU PASSAPORTE DE SABORES* fades in.
-- [ ] The splash closes by itself and the symbol flies to the gallery's app bar.
-- [ ] Gallery › Abertura, choose *4 s* and tap *Ver abertura*: the stars keep
-      circling until the 4 s simulated load ends, then settle quickly.
-- [ ] Gallery › Abertura, choose *Imediato* and tap *Ver abertura*: the
-      introduction is compressed (no long wait).
+- [ ] The splash closes by itself and the symbol flies to the header of Início.
 - [ ] With "Remove animations" on in Android's accessibility settings: no
       movement anywhere; the splash shows its final frame; the loader only
       fades.
-- [ ] Each gallery movement plays as described in
+- [ ] The stamp and celebration in the reward summary play as described in
       [animation_language.md](animation_language.md); *Carimbar* vibrates at
       the impact on a phone with haptics.
 

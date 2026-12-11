@@ -32,17 +32,6 @@
   "sort_order": 3
  },
  {
-  "id": "raizes-da-terra",
-  "name": "Raízes da terra",
-  "description": "Prove cinco alimentos tradicionais diferentes.",
-  "criterion": {
-   "type": "distinct_dishes_in_category",
-   "category": "tradicionais",
-   "count": 5
-  },
-  "sort_order": 4
- },
- {
   "id": "pe-na-estrada",
   "name": "Pé na estrada",
   "description": "Registre experiências em cinco municípios diferentes.",
@@ -50,7 +39,7 @@
    "type": "distinct_municipalities",
    "count": 5
   },
-  "sort_order": 5
+  "sort_order": 4
  },
  {
   "id": "paladar-sergipano",
@@ -60,7 +49,7 @@
    "type": "distinct_dishes",
    "count": 10
   },
-  "sort_order": 6
+  "sort_order": 5
  },
  {
   "id": "guardiao-dos-sabores",
@@ -69,7 +58,7 @@
   "criterion": {
    "type": "any_category_complete"
   },
-  "sort_order": 7
+  "sort_order": 6
  },
  {
   "id": "mangabeiro",
@@ -80,7 +69,7 @@
    "ingredient": "mangaba",
    "count": 1
   },
-  "sort_order": 8
+  "sort_order": 7
  },
  {
   "id": "sabores-do-sertao",
@@ -91,7 +80,7 @@
    "category": "sertao",
    "count": 3
   },
-  "sort_order": 9
+  "sort_order": 8
  },
  {
   "id": "sergipano-de-carteirinha",
@@ -101,16 +90,6 @@
    "type": "collection_complete",
    "collection": "colecao-inicial"
   },
-  "sort_order": 10
- },
- {
-  "id": "cinco-estrelas",
-  "name": "Cinco estrelas",
-  "description": "Faça check-in em estabelecimentos de cinco municípios diferentes.",
-  "criterion": {
-   "type": "distinct_checkin_municipalities",
-   "count": 5
-  },
-  "sort_order": 11
+  "sort_order": 9
  }
 ]

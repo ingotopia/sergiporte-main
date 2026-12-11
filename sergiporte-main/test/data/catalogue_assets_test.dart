@@ -58,10 +58,25 @@ void main() {
     }
   });
 
-  test('the 75 municipalities of Sergipe with unique IBGE codes', () {
-    expect(municipalities.length, 75);
-    expect(codes.length, 75);
-    expect(municipalities.map((Map<String, dynamic> m) => m['name']).toSet().length, 75);
+  test('the largest cities of Sergipe, plus Indiaroba, with unique IBGE codes', () {
+    // The ten most populous municipalities (IBGE, Censo 2022, SIDRA table
+    // 4709) and Indiaroba, which the mangaba content depends on.
+    const Set<int> expected = <int>{
+      2800308, // Aracaju
+      2804805, // Nossa Senhora do Socorro
+      2802908, // Itabaiana
+      2803500, // Lagarto
+      2806701, // São Cristóvão
+      2802106, // Estância
+      2807402, // Tobias Barreto
+      2807105, // Simão Dias
+      2800605, // Barra dos Coqueiros
+      2804508, // Nossa Senhora da Glória
+      2802809, // Indiaroba
+    };
+    expect(codes, expected);
+    expect(municipalities.length, expected.length);
+    expect(municipalities.map((Map<String, dynamic> m) => m['name']).toSet().length, expected.length);
     for (final Map<String, dynamic> m in municipalities) {
       final int code = m['ibge_code'] as int;
       expect(code, inInclusiveRange(2800000, 2899999));
@@ -128,7 +143,6 @@ void main() {
       AchievementCriterion.anyCategoryComplete,
       AchievementCriterion.dishWithIngredient,
       AchievementCriterion.collectionComplete,
-      AchievementCriterion.distinctCheckinMunicipalities,
     };
     for (final Map<String, dynamic> a in achievements) {
       final AchievementCriterion c = AchievementCriterion.fromJson(a['criterion'] as Map<String, dynamic>);
