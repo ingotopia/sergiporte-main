@@ -69,7 +69,6 @@ loading times and reduced motion: [docs/running_and_testing.md](docs/running_and
 * [Design system](docs/design_system.md)
 * [Five-star animation language](docs/animation_language.md) and its
   [interactive preview](docs/animation_preview.html)
-* [Typography and the Casa Baru typeface](docs/typography.md)
 * [Content sources and editorial workflow](docs/content_sources.md)
 * [Privacy (LGPD)](docs/privacy.md)
 * [Installation (Windows)](docs/installation.md)
